@@ -1,0 +1,3 @@
+# Zips and versions.txt must arrive exactly as they are
+*.zip binary
+versions.txt -text
