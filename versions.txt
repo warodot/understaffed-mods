@@ -1,2 +1,2 @@
-BetterComms=0.2.23 fd1096db7165a4f2ed3630c3a3fea4d12a8afd711bdce37e6191ead8c35a865b
+BetterComms=0.2.24 d18daddccd42156f4e5c97392ea0c218ec2a10d50efd2c69569166403da17b57
 UnderstaffedDebug=0.4.0 bedabdba1431d7bb599eb486499cea87dbc1e330bff0ced23e19db3ea622a6b1
